@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pham Hong Anh - Business Analysis & Product</title>
+<meta name="description" content="Portfolio of Pham Hong Anh - Business Analyst and Product Owner who turns business needs into user stories and structured requirements.">
+<!-- match the visitor's system theme before paint (no storage) -->
+<script>if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav>
+  <div class="clock" id="clock">Asia/Ho_Chi_Minh</div>
+  <div class="nav-pill">
+    <a href="#about" class="active">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificates" class="nav-optional">Certificates</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+    <span class="theme-icon" aria-hidden="true"></span>
+  </button>
+</nav>
+
+<!-- sticky table of contents (Magic Portfolio style) -->
+<aside class="toc" aria-label="Section navigation">
+  <a href="#about" class="toc-item active"><span class="toc-line"></span><span class="toc-text">About</span></a>
+  <a href="#experience" class="toc-item"><span class="toc-line"></span><span class="toc-text">Experience</span></a>
+  <a href="#projects" class="toc-item"><span class="toc-line"></span><span class="toc-text">Work</span></a>
+  <a href="#skills" class="toc-item"><span class="toc-line"></span><span class="toc-text">Skills</span></a>
+  <a href="#certificates" class="toc-item"><span class="toc-line"></span><span class="toc-text">Certificates</span></a>
+  <a href="#contact" class="toc-item"><span class="toc-line"></span><span class="toc-text">Contact</span></a>
+</aside>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker reveal" style="--d:0s"><span class="pulse"></span>Open to business analysis & product roles</span>
+    <h1 class="title reveal" style="--d:.08s">Hi, I'm Hong Anh - I turn <span class="accent">ambiguity</span> into structure.</h1>
+    <div class="hero-summary reveal" style="--d:.16s">
+      <p class="lead">Business Analytics student who works between business needs and product delivery.</p>
+      <p class="body">Experienced in writing <strong>PRDs and detailed specs</strong> for product features, in <strong>product ideation</strong>, and in <strong>running a startup from idea to first users</strong>. Comfortable on both sides of the table: digging into <strong>user and operational problems</strong>, then turning them into <strong>clear requirements teams can act on</strong>.</p>
+    </div>
+    <div class="hero-intro reveal" style="--d:.24s">
+      <span class="avatar" aria-hidden="true">HA</span>
+      <a class="about-link" href="#about">Read about me <span aria-hidden="true">&#8594;</span></a>
+    </div>
+    <div class="hero-tags reveal" style="--d:.32s">
+      <span class="tag">Business Analysis</span>
+      <span class="tag">Product Owner</span>
+      <span class="tag">Founder</span>
+      <span class="tag">User Research</span>
+    </div>
+    <div class="hero-cta reveal" style="--d:.40s">
+      <a class="btn btn-primary" href="#contact">Get in touch</a>
+      <a class="btn btn-ghost" href="#projects">See my work</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow reveal">01 - About</div>
+    <h2 class="section-title reveal" style="--d:.06s">A bit about me</h2>
+    <div class="about-card reveal" style="--d:.12s">
+      <p>I'm a Business Analytics student at VinUniversity who works where business needs meet delivery: eliciting requirements from stakeholders, shaping them into user stories with clear acceptance criteria, and keeping engineering, QA, and business teams aligned through Agile sprints and UAT.</p>
+      <p>Right now that means replacing spreadsheet-driven workflows with real product at UpBase. Before that, I managed a 10-project deep-tech portfolio, shipped an AI case-interview tool to 400+ applicants, built an agentic AI decision system for MIS Talent 2026, and founded a startup I pivoted after 70+ customer interviews.</p>
+      <p>I'm fluent in English (IELTS 8.5), conversational in Mandarin (HSK3), and most comfortable in Lark, Figma, Tableau, and n8n - wherever research turns into structure. I'm especially interested in fintech and in how AI changes the way teams work.</p>
+      <div class="stat-row">
+        <div class="stat"><div class="stat-num">92.7%</div><div class="stat-label">BOOKING ACTIVATION, UPBASE</div></div>
+        <div class="stat"><div class="stat-num">400+</div><div class="stat-label">APPLICANTS, CASE TRAINER</div></div>
+        <div class="stat"><div class="stat-num">70+</div><div class="stat-label">INTERVIEWS, EDURA</div></div>
+        <div class="stat"><div class="stat-num">10</div><div class="stat-label">PROJECTS MANAGED</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow reveal">02 - Experience</div>
+    <h2 class="section-title reveal" style="--d:.06s">Where I've worked</h2>
+    <p class="section-hint reveal" style="--d:.1s">Tap a role to expand</p>
+
+    <div class="role-card reveal" role="button" tabindex="0" aria-expanded="false" style="--d:.14s" onclick="toggleRole(this)">
+      <div class="role-top">
+        <div class="role-top-left">
+          <div class="role-toggle">+</div>
+          <div>
+            <div class="role-org">UpBase JSC</div>
+            <div class="role-title">Product Owner Intern</div>
+          </div>
+        </div>
+        <div class="role-date">JUL 2026 - PRESENT</div>
+      </div>
+      <div class="role-body">
+        <div class="role-body-inner">
+          <ul>
+            <li>Designed a Creator Master Database and agency campaign module to replace spreadsheet tracking, after tracing booking delays to manual data handling across 5+ disconnected sources (Sheets, Lark, Excel) - reaching 92.7% booking activation (agencies creating at least one booking within a week of release).</li>
+            <li>Benchmarked Shopee and TikTok Shop return flows by mapping each BPMN step to their API statuses and Seller Center screens, then adapted them into a standardized return process for the company's D2C website.</li>
+            <li>Running UAT with QA and engineering, and defining GA4 adoption KPIs.</li>
+          </ul>
+          <a class="role-link" href="#work-upbase" onclick="event.stopPropagation()">View project &#8594;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card reveal" role="button" tabindex="0" aria-expanded="false" style="--d:.2s" onclick="toggleRole(this)">
+      <div class="role-top">
+        <div class="role-top-left">
+          <div class="role-toggle">+</div>
+          <div>
+            <div class="role-org">VinUniversity Entrepreneurship Lab</div>
+            <div class="role-title">Project Associate - DeepTech Launchpad 2026</div>
+          </div>
+        </div>
+        <div class="role-date">MAR 2026 - JUL 2026</div>
+      </div>
+      <div class="role-body">
+        <div class="role-body-inner">
+          <ul>
+            <li>Managed a portfolio of 10 deep-tech projects - tracking R&amp;D milestones, flagging technical-commercial misalignments, and keeping each team's roadmap connected to GTM timelines.</li>
+            <li>Built a Sheets milestone tracker and weekly reports that aligned founders and program leads on delivery and resources.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card reveal" role="button" tabindex="0" aria-expanded="false" style="--d:.26s" onclick="toggleRole(this)">
+      <div class="role-top">
+        <div class="role-top-left">
+          <div class="role-toggle">+</div>
+          <div>
+            <div class="role-org">Project X</div>
+            <div class="role-title">Associate Product Owner</div>
+          </div>
+        </div>
+        <div class="role-date">JAN 2026 - PRESENT</div>
+      </div>
+      <div class="role-body">
+        <div class="role-body-inner">
+          <ul>
+            <li>Shipped an AI-assisted case interview tool across ChatGPT, Claude, and Gemini to an elite 400+ applicant pool, capturing an 86% strong advocacy signal.</li>
+            <li>Standardized case content into a structured framework by domain and difficulty, built from 10+ expert interviews - producing 75 cases and a full PRD rated 4.0/5 for realism.</li>
+          </ul>
+          <a class="role-link" href="#work-pjx" onclick="event.stopPropagation()">View project &#8594;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card reveal" role="button" tabindex="0" aria-expanded="false" style="--d:.32s" onclick="toggleRole(this)">
+      <div class="role-top">
+        <div class="role-top-left">
+          <div class="role-toggle">+</div>
+          <div>
+            <div class="role-org">Edura</div>
+            <div class="role-title">Founder &amp; Project Manager</div>
+          </div>
+        </div>
+        <div class="role-date">SEP 2025 - JAN 2026</div>
+      </div>
+      <div class="role-body">
+        <div class="role-body-inner">
+          <ul>
+            <li>Led a team of 6 to launch a cloud-native B2B SaaS platform from concept to validated pilot in under 90 days, delivering a functional MVP 2x faster than traditional enterprise timelines.</li>
+            <li>Conducted 70+ qualitative customer interviews and mapped 10 regional competitors, then executed a strategic pivot to remove core operational bottlenecks for 3 pilot centers.</li>
+          </ul>
+          <a class="role-link" href="#work-edura" onclick="event.stopPropagation()">View project &#8594;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow reveal">03 - Work</div>
+    <h2 class="section-title reveal" style="--d:.06s">Work &amp; galleries</h2>
+    <div class="work-list">
+
+      <article class="work-item reveal" id="work-upbase">
+        <div class="work-head">
+          <div class="work-head-main">
+            <span class="work-tag">Product Owner Intern &middot; UpBase JSC</span>
+            <h3 class="work-title">Creator Master Database &amp; Returns</h3>
+          </div>
+          <span class="work-date">Jul 2026 &ndash; Present</span>
+        </div>
+        <p class="work-desc">Replaced spreadsheet tracking across 5+ disconnected sources with a Creator Master Database and agency campaign module - reaching 92.7% booking activation within a week of release.</p>
+
+        <div class="carousel">
+          <button class="carousel-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <div class="carousel-track" tabindex="0" aria-label="UpBase gallery" aria-roledescription="carousel">
+            <article class="slide">
+              <div class="slide-cover g5">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">ROOT CAUSE</span>
+                <div>
+                  <h3 class="slide-title">5+ Disconnected Sources</h3>
+                  <p class="slide-cap">Booking delays traced to manual data handling across Sheets, Lark &amp; Excel.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g5">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">OUTCOME</span>
+                <div>
+                  <h3 class="slide-title">92.7% Activation</h3>
+                  <p class="slide-cap">Agencies creating at least one booking within a week of release.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g5">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">RETURNS</span>
+                <div>
+                  <h3 class="slide-title">Benchmarked Return Flow</h3>
+                  <p class="slide-cap">Shopee &amp; TikTok Shop flows mapped step by step in BPMN, adapted for the D2C website.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Next slide">&#8250;</button>
+          <div class="carousel-dots" role="tablist" aria-label="Choose slide"></div>
+        </div>
+      </article>
+
+
+      <article class="work-item reveal" id="work-pjx">
+        <div class="work-head">
+          <div class="work-head-main">
+            <span class="work-tag">Product Owner &middot; Project X</span>
+            <h3 class="work-title">PJX Case Trainer</h3>
+          </div>
+          <span class="work-date">Jan 2026 &ndash; Present</span>
+        </div>
+        <p class="work-desc">AI-assisted case interview tool shipped to an elite 400+ applicant pool across ChatGPT, Claude, and Gemini - capturing an 86% strong advocacy signal. 75 structured cases and a full PRD rated 4.0/5 for realism.</p>
+
+        <div class="carousel">
+          <button class="carousel-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <div class="carousel-track" tabindex="0" aria-label="PJX Case Trainer gallery" aria-roledescription="carousel">
+            <article class="slide">
+              <div class="slide-cover g1">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">THE PRODUCT</span>
+                <div>
+                  <h3 class="slide-title">400+ Applicants</h3>
+                  <p class="slide-cap">One trainer across ChatGPT, Claude &amp; Gemini, with an 86% strong advocacy signal.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g1">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">CASEHUB</span>
+                <div>
+                  <h3 class="slide-title">Content System</h3>
+                  <p class="slide-cap">75 cases by domain &amp; difficulty from 10+ expert interviews; PRD rated 4.0/5 for realism.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g1">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">VALIDATION</span>
+                <div>
+                  <h3 class="slide-title">Pre-Launch Testing</h3>
+                  <p class="slide-cap">30-test-case usability protocol &amp; 6 user interviews to close UX gaps.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Next slide">&#8250;</button>
+          <div class="carousel-dots" role="tablist" aria-label="Choose slide"></div>
+        </div>
+
+        <div class="work-links">
+          <a class="role-link" href="https://projectxvietnam.com/sfp2026/case-trainer" aria-controls="embed-pjx" aria-expanded="false" onclick="toggleEmbed(event, this)">Visit site &#8594;</a>
+          <a class="role-link" href="https://drive.google.com/file/d/1oxlKhKFLcSAq-IHg4qCrSC1bZaN0SNZu/view" target="_blank" rel="noopener">View PRD &#8594;</a>
+        </div>
+
+        <div class="embed-panel" id="embed-pjx">
+          <div class="embed-bar">
+            <span>PJX Case Trainer &mdash; live preview</span>
+            <a href="https://projectxvietnam.com/sfp2026/case-trainer" target="_blank" rel="noopener">Open in new tab &#8594;</a>
+          </div>
+          <iframe title="PJX Case Trainer live preview" loading="lazy" data-src="https://projectxvietnam.com/sfp2026/case-trainer"></iframe>
+        </div>
+      </article>
+
+      <article class="work-item reveal" id="work-mis">
+        <div class="work-head">
+          <div class="work-head-main">
+            <span class="work-tag">Semi-finalist &middot; MIS Talent 2026</span>
+            <h3 class="work-title">Agentic AI Decision System</h3>
+          </div>
+          <span class="work-date">2026</span>
+        </div>
+        <p class="work-desc">Semi-finalist out of 140 teams. An agentic AI system for contract approvals, from data intake to 4 AI agents to a final decision card - designed to cut decision prep from 1&ndash;2 days to under an hour.</p>
+
+        <div class="carousel">
+          <button class="carousel-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <div class="carousel-track" tabindex="0" aria-label="MIS Talent 2026 gallery" aria-roledescription="carousel">
+            <article class="slide">
+              <div class="slide-cover g4">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">ARCHITECTURE</span>
+                <div>
+                  <h3 class="slide-title">ERD + n8n Workflow</h3>
+                  <p class="slide-cap">Data model and orchestration from data intake through 4 AI agents to a decision card.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g4">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">DASHBOARD</span>
+                <div>
+                  <h3 class="slide-title">Founder-Ready View</h3>
+                  <p class="slide-cap">Funding gap, risk level, alerts &amp; financing options in one view.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g4">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">GOVERNANCE</span>
+                <div>
+                  <h3 class="slide-title">Human in the Loop</h3>
+                  <p class="slide-cap">Approval gates require human sign-off on decisions above 300M VND.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Next slide">&#8250;</button>
+          <div class="carousel-dots" role="tablist" aria-label="Choose slide"></div>
+        </div>
+
+        <div class="work-links">
+          <a class="role-link" href="https://drive.google.com/file/d/1sFUCKk3EtAe-RfqI-5LFYCMDMXTHqZCf/view?usp=sharing" aria-controls="embed-mis" aria-expanded="false" onclick="toggleEmbed(event, this)">View pitch deck &#8594;</a>
+        </div>
+
+        <div class="embed-panel" id="embed-mis">
+          <div class="embed-bar">
+            <span>MIS Talent 2026 &mdash; pitch deck</span>
+            <a href="https://drive.google.com/file/d/1sFUCKk3EtAe-RfqI-5LFYCMDMXTHqZCf/view?usp=sharing" target="_blank" rel="noopener">Open in new tab &#8594;</a>
+          </div>
+          <iframe title="MIS Talent 2026 pitch deck" loading="lazy" data-src="https://drive.google.com/file/d/1sFUCKk3EtAe-RfqI-5LFYCMDMXTHqZCf/preview"></iframe>
+        </div>
+      </article>
+
+      <article class="work-item reveal" id="work-edura">
+        <div class="work-head">
+          <div class="work-head-main">
+            <span class="work-tag">Founder &middot; EdTech</span>
+            <h3 class="work-title">Edura</h3>
+          </div>
+          <span class="work-date">Sep 2025 &ndash; Jan 2026</span>
+        </div>
+        <p class="work-desc">Cloud-native B2B SaaS for small and mid-sized education centers. Led a team of 6 from concept to validated pilot in under 90 days, with 3 pilot centers onboarded.</p>
+
+        <div class="carousel">
+          <button class="carousel-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <div class="carousel-track" tabindex="0" aria-label="Edura gallery" aria-roledescription="carousel">
+            <article class="slide">
+              <div class="slide-cover g2">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">PLATFORM</span>
+                <div>
+                  <h3 class="slide-title">All-In-One Platform</h3>
+                  <p class="slide-cap">Scheduling, AI quiz generation, KPI tracking &amp; Zalo parent notifications.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g2">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">PILOT</span>
+                <div>
+                  <h3 class="slide-title">3-Month Pilot</h3>
+                  <p class="slide-cap">Concept to validated pilot in under 90 days with a team of 6, onboarding 3 centers.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g2">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">RESEARCH</span>
+                <div>
+                  <h3 class="slide-title">Customer Discovery</h3>
+                  <p class="slide-cap">70+ interviews, 10 competitors mapped, 3 unmet needs drove a pivot.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Next slide">&#8250;</button>
+          <div class="carousel-dots" role="tablist" aria-label="Choose slide"></div>
+        </div>
+
+        <div class="work-links">
+          <a class="role-link" href="https://drive.google.com/file/d/1J2KMbWtOwWwCkuKfyGpjLeaDR61miWNZ/view?usp=sharing" aria-controls="embed-edura" aria-expanded="false" onclick="toggleEmbed(event, this)">View pitch deck &#8594;</a>
+        </div>
+
+        <div class="embed-panel" id="embed-edura">
+          <div class="embed-bar">
+            <span>Edura &mdash; pitch deck</span>
+            <a href="https://drive.google.com/file/d/1J2KMbWtOwWwCkuKfyGpjLeaDR61miWNZ/view?usp=sharing" target="_blank" rel="noopener">Open in new tab &#8594;</a>
+          </div>
+          <iframe title="Edura pitch deck" loading="lazy" data-src="https://drive.google.com/file/d/1J2KMbWtOwWwCkuKfyGpjLeaDR61miWNZ/preview"></iframe>
+        </div>
+      </article>
+
+      <article class="work-item reveal">
+        <div class="work-head">
+          <div class="work-head-main">
+            <span class="work-tag">Personal project</span>
+            <h3 class="work-title">SnapMatch</h3>
+          </div>
+        </div>
+        <p class="work-desc">Concept-driven photography booking platform with Pinterest-style discovery, built from 8 user interviews. Full ERD and exception-handling logic.</p>
+
+        <div class="carousel">
+          <button class="carousel-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <div class="carousel-track" tabindex="0" aria-label="SnapMatch gallery" aria-roledescription="carousel">
+            <article class="slide">
+              <div class="slide-cover g3">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">CONCEPT</span>
+                <div>
+                  <h3 class="slide-title">Booking Platform</h3>
+                  <p class="slide-cap">Photography booking with Pinterest-style visual discovery.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g3">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">RESEARCH</span>
+                <div>
+                  <h3 class="slide-title">8 User Interviews</h3>
+                  <p class="slide-cap">Direction shaped by 8 user interviews with photographers &amp; clients.</p>
+                </div>
+              </div>
+            </article>
+            <article class="slide">
+              <div class="slide-cover g3">
+                <div class="cover-shape" style="width:200px; height:200px; top:-70px; right:-50px;"></div>
+                <div class="cover-shape" style="width:120px; height:120px; bottom:-40px; left:40px;"></div>
+                <span class="slide-tag">SYSTEM</span>
+                <div>
+                  <h3 class="slide-title">ERD &amp; Logic</h3>
+                  <p class="slide-cap">Full ERD and exception-handling logic for the booking flow.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Next slide">&#8250;</button>
+          <div class="carousel-dots" role="tablist" aria-label="Choose slide"></div>
+        </div>
+
+        <div class="work-links">
+          <a class="role-link" href="https://rare-father-918.notion.site/SNAPMATCH-3549f2cc079f808e8b76e8ef9d906f35" aria-controls="embed-snap" aria-expanded="false" onclick="toggleEmbed(event, this)">View PRD &#8594;</a>
+        </div>
+
+        <div class="embed-panel" id="embed-snap">
+          <div class="embed-bar">
+            <span>SnapMatch &mdash; PRD preview</span>
+            <a href="https://rare-father-918.notion.site/SNAPMATCH-3549f2cc079f808e8b76e8ef9d906f35" target="_blank" rel="noopener">Open in new tab &#8594;</a>
+          </div>
+          <iframe title="SnapMatch PRD preview" loading="lazy" data-src="https://rare-father-918.notion.site/SNAPMATCH-3549f2cc079f808e8b76e8ef9d906f35"></iframe>
+        </div>
+      </article>
+
+      <article class="work-item reveal recognition">
+        <div class="work-head">
+          <div class="work-head-main">
+            <span class="work-tag">Recognition</span>
+            <h3 class="work-title">Awards &amp; honors</h3>
+          </div>
+        </div>
+        <div class="award-list">
+          <div class="award-row"><span class="dot"></span><span>Semi-finalist (out of 140 teams) - MIS Talent 2026 (Management Information System)</span></div>
+          <div class="award-row"><span class="dot"></span><span>Top 10, Venture X (Startup Incubation Competition)</span></div>
+          <div class="award-row"><span class="dot"></span><span>Top 30 - Heading for the Future: Product Management, AIESEC Vietnam 2025</span></div>
+          <div class="award-row"><span class="dot"></span><span>NUS ASEAN SPARK Fellowship - NUS Enterprise Summer Program</span></div>
+          <div class="award-row"><span class="dot"></span><span>College of Business &amp; Management Dean's Distinction Scholarship (95% tuition)</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow reveal">04 - Skills</div>
+    <h2 class="section-title reveal" style="--d:.06s">What I work with</h2>
+    <div class="skill-card reveal" style="--d:.12s">
+      <h4>Business Analysis</h4>
+      <div class="pill-row"><span class="pill">Requirements Elicitation</span><span class="pill">User Stories &amp; Acceptance Criteria</span><span class="pill">PRD / BRD</span><span class="pill">Process Mapping (BPMN)</span><span class="pill">UAT</span><span class="pill">Stakeholder Management</span></div>
+    </div>
+    <div class="skill-card reveal" style="--d:.16s">
+      <h4>Product &amp; Strategy</h4>
+      <div class="pill-row"><span class="pill">Product Roadmapping</span><span class="pill">Product Strategy</span><span class="pill">User Research</span><span class="pill">Journey Mapping</span><span class="pill">Wireframing &amp; Prototyping</span></div>
+    </div>
+    <div class="skill-card reveal" style="--d:.2s">
+      <h4>Data &amp; Analytics</h4>
+      <div class="pill-row"><span class="pill">SQL</span><span class="pill">Excel</span><span class="pill">Tableau</span><span class="pill">Power BI</span><span class="pill">GA4 KPIs</span></div>
+    </div>
+    <div class="skill-card reveal" style="--d:.24s">
+      <h4>AI &amp; Automation</h4>
+      <div class="pill-row"><span class="pill">n8n</span><span class="pill">Claude Code</span><span class="pill">Codex</span><span class="pill">Google Antigravity</span></div>
+    </div>
+    <div class="skill-card reveal" style="--d:.28s">
+      <h4>Tools</h4>
+      <div class="pill-row"><span class="pill">Lark</span><span class="pill">Jira</span><span class="pill">Miro</span><span class="pill">Figma</span><span class="pill">Visily</span><span class="pill">Draw.io</span><span class="pill">Lucidchart</span><span class="pill">Camunda</span><span class="pill">Postman</span><span class="pill">Microsoft Office</span><span class="pill">Google Workspace</span></div>
+    </div>
+    <div class="skill-card reveal" style="--d:.32s">
+      <h4>Languages</h4>
+      <div class="pill-row"><span class="pill">English - IELTS 8.5</span><span class="pill">Vietnamese - Native</span><span class="pill">Mandarin - Conversational (HSK3)</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <div class="wrap">
+    <div class="eyebrow reveal">05 - Certificates</div>
+    <h2 class="section-title reveal" style="--d:.06s">Certifications</h2>
+    <div class="cert-grid">
+      <div class="skill-card reveal" style="--d:.12s">
+        <span class="cert-issuer">Ninja Academy</span>
+        <h3 class="cert-name">Foundation in Business Analysis</h3>
+        <a class="role-link" href="https://drive.google.com/file/d/1LBoiyGdehVBiIOgHUh83cVZgLEYuwQor/view?usp=sharing" target="_blank" rel="noopener">View certificate &#8594;</a>
+      </div>
+      <div class="skill-card reveal" style="--d:.18s">
+        <span class="cert-issuer">DataCamp</span>
+        <h3 class="cert-name">Introduction to SQL</h3>
+        <a class="role-link" href="https://drive.google.com/file/d/1HSm9CoSrAFuUIp-h6UitvAlInlgfdkII/view?usp=sharing" target="_blank" rel="noopener">View certificate &#8594;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <h2>Let's work on something structured together.</h2>
+      <p>Open to business analysis and product owner roles. The fastest way to reach me is email.</p>
+      <div class="contact-links">
+        <button class="contact-btn" id="emailRevealBtn" onclick="revealEmail()" type="button">Email me &#8594;</button>
+        <div class="email-reveal" id="emailReveal" aria-live="polite"></div>
+        <a class="contact-btn outline" href="https://www.linkedin.com/in/h%E1%BB%93ng-anh-ph%E1%BA%A1m-1619b7279/" target="_blank" rel="noopener">LinkedIn &#8594;</a>
+        <a class="contact-btn outline" href="tel:+84933138899">0933 138 899</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Pham Hong Anh - Gia Lam, Hanoi, Vietnam</span>
+      <span>&copy; 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js" defer></script>
+
+</body>
+</html>

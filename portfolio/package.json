@@ -1,0 +1,9 @@
+{
+  "name": "honganh-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pham Hong Anh - personal portfolio (static HTML/CSS/JS)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
