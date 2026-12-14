@@ -87,6 +87,7 @@ You are a copywriter and content strategist who understands PM and BA hiring.
 - CECS1050 regression model — R²=0.606, 145 respondents, 3 significant predictors
 - KONNECT (influencer marketplace pitch) — Shark Tank-style competition
 - Home Credit Vietnam PM case — 46% drop-off problem, BPMN + persona + solution
+- Shop Together (H4TF PM Academy 2026 graduation project) — Shopee-set case on 18–24 cart drop-off (2.79% vs 5.20% order/visit); proposed + designed, not shipped; data is a simulated case dataset (n=310). Never say "worked at Shopee".
 
 ---
 

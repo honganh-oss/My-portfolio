@@ -55,59 +55,6 @@ const navObserver = new IntersectionObserver((entries) => {
 }, { rootMargin: '-40% 0px -50% 0px' });
 sections.forEach(s => { if(s.id) navObserver.observe(s); });
 
-// ===== carousels / slide-like galleries (one per work item) =====
-document.querySelectorAll('.carousel').forEach(initCarousel);
-function initCarousel(root){
-  const track = root.querySelector('.carousel-track');
-  const dotsWrap = root.querySelector('.carousel-dots');
-  const prev = root.querySelector('.carousel-btn.prev');
-  const next = root.querySelector('.carousel-btn.next');
-  if(!track || !dotsWrap) return;
-  const slides = Array.from(track.children);
-
-  // build dot indicators
-  slides.forEach((_, i) => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.setAttribute('role', 'tab');
-    b.setAttribute('aria-label', 'Go to slide ' + (i + 1));
-    if(i === 0) b.classList.add('active');
-    b.addEventListener('click', () => scrollToSlide(i));
-    dotsWrap.appendChild(b);
-  });
-  const dots = Array.from(dotsWrap.children);
-
-  function scrollToSlide(i){
-    track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
-  }
-  function current(){
-    // nearest slide to current scroll position (robust against the gap)
-    const x = track.scrollLeft;
-    let best = 0, bestDist = Infinity;
-    slides.forEach((s, i) => {
-      const d = Math.abs((s.offsetLeft - track.offsetLeft) - x);
-      if(d < bestDist){ bestDist = d; best = i; }
-    });
-    return best;
-  }
-  function sync(){
-    const idx = current();
-    dots.forEach((d, i) => d.classList.toggle('active', i === idx));
-    if(prev) prev.disabled = idx <= 0;
-    if(next) next.disabled = idx >= slides.length - 1;
-  }
-  if(prev) prev.addEventListener('click', () => scrollToSlide(Math.max(0, current() - 1)));
-  if(next) next.addEventListener('click', () => scrollToSlide(Math.min(slides.length - 1, current() + 1)));
-  track.addEventListener('keydown', (e) => {
-    if(e.key === 'ArrowRight'){ e.preventDefault(); scrollToSlide(Math.min(slides.length - 1, current() + 1)); }
-    if(e.key === 'ArrowLeft'){ e.preventDefault(); scrollToSlide(Math.max(0, current() - 1)); }
-  });
-  let raf;
-  track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(sync); });
-  window.addEventListener('resize', sync);
-  sync();
-}
-
 // email reveal + copy
 function revealEmail(){
   const btn = document.getElementById('emailRevealBtn');
